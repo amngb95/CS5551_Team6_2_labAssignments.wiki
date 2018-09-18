@@ -30,8 +30,11 @@ We have Created 5 issues we can see below
 
 ![Issues](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Issues.PNG)
 
-Contribution Chart is below 
+8.Contribution Chart is below 
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/ContributionChart.PNG)
+
+9.UML Class Diagram
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/School%20Library%20System.PNG)
 
 
 ## References : 
