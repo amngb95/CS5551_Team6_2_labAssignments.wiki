@@ -10,7 +10,30 @@ class id : 42
 
 Create the Web application using angular JS and  bootstrap framework 
 
+3.Login and register page.
 
+The very first thing is to initiate the angular JS app and creating the routes for login, register, and home page.
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Javascript.PNG)
+
+
+First, we have created the login page and register page which looks like,
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Initial%20Login.PNG)
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Registration.PNG)
+
+4.The below screenshot illustrates the user details stored in the local storage after successful registration.
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/After_Registration.PNG)
+
+And clicking on login with facebook button a pop-up dialog appears like below,
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Facebook.PNG)
+
+5.Home Page
+We have created a container to show the logged in username top right corner for both normal and Facebook SignIn and also created the Logout button to allow the user to sign out from the application.
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/HomePage.PNG)
+
+6.About and Contact Page
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/About.PNG)
+
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/contact.PNG)
 
 7.We have created Three Increments
 
