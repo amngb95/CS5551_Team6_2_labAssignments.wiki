@@ -31,4 +31,9 @@ We have Created 5 issues we can see below
 ![Issues](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Issues.PNG)
 
 
+## References : 
+1. https://developers.google.com/knowledge-graph/
+2. https://developers.facebook.com/docs/facebook-login/
+
+
 
