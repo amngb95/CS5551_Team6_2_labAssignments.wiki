@@ -9,3 +9,26 @@ class id : 42
 ## Objective
 
 Create the Web application using angular JS and  bootstrap framework 
+
+
+
+7.We have created Three Increments
+
+Increment 1
+
+![Increment 1](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Increment%201.PNG)
+
+Increment 2
+
+![Increment 2](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Increment%202.PNG)
+
+Increment 3
+
+![Increment 3](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Increment%203.PNG)
+
+We have Created 5 issues we can see below
+
+![Issues](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Issues.PNG)
+
+
+
