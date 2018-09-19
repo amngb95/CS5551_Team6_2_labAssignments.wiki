@@ -22,11 +22,11 @@ First, we have created the login page and register page which looks like,
 4.The below screenshot illustrates the user details stored in the local storage after successful registration.
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/After_Registration.PNG)
 
-And clicking on login with facebook button a pop-up dialog appears like below,
+After clicking the login with facebook button a pop-up dialog box appears like below,
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Facebook.PNG)
 
 5.Home Page
-We have created a container to show the logged in username top right corner for both normal and Facebook SignIn and also created the Logout button to allow the user to sign out from the application.
+We have created a container to show the logged in username top left corner for normal SignIn and also created the Logout button when we click the logout Button then it will redirect to LoginPage
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/HomePage.PNG)
 
 6.About and Contact Page
