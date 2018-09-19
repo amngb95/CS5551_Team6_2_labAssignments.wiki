@@ -7,8 +7,7 @@ class id : 34
 
 class id : 42
 ## Objective
-
-Create the Web application using angular JS and  bootstrap framework 
+Create a web application with Login,Register,Home,About and Contact Pages.In Login Page we used Facebook oAuth and Normal login to Sign in.In Register page we create a form to fill the details for New users.In Home Page Mashup Application is done .In About Page we just given the Project Description and finally In contact page just given the details of my Team.
 
 3.Login and register page.
 
