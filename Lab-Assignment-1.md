@@ -9,20 +9,20 @@ class id : 42
 ## 2.Objective
 Create a web application with Login,Register,Home,About and Contact Pages.In Login Page we used Facebook oAuth and Normal login to Sign in.In Register page we create a form to fill the details for New users.In Home Page Mashup Application is done .In About Page we just given the Project Description and finally In contact page just given the details of my Team.
 
-# 3.Login and register page.
+# 3.SigIn and SignUp page.
 
-The very first thing is to initiate the angular JS app and creating the routes for login, register, and home page.
+We need to start the angular JS app and routes are created for login page, register page, and home page.
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Javascript.PNG)
 
 
-First, we have created the login page and register page which looks like,
+Login and Register page are created and the Screenshots are below 
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Initial%20Login.PNG)
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Registration.PNG)
 
-4.The below screenshot illustrates the user details stored in the local storage after successful registration.
+4.Screenshot illustrates user details which are stored in web local storage after successful registration.
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/After_Registration.PNG)
 
-After clicking the login with facebook button a pop-up dialog box appears like below,
+After completion of normal sign page just click the button LOGIN WITH BUTTON then the screen shot of Facebook login page looks below
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Documents/Facebook.PNG)
 
 # 5.Home Page
@@ -62,9 +62,6 @@ We have Created 5 issues we can see below
 # References : 
 1. https://developers.google.com/knowledge-graph/
 2. https://developers.facebook.com/docs/facebook-login/
-
-# 10.YouTube Link
-https://www.youtube.com/watch?v=3rmDSIIdeQ4&list=UUlO15qFB-kgDAx-oUxhVPDA
 
 
 
