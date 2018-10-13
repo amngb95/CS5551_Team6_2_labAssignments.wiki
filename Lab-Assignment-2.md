@@ -36,7 +36,16 @@ I create a home page with four square API and Google vision API which are shown 
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/home_ts.PNG)
 ### HomePage googleVisionAPI Html snippet
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Google_Vision_Html.PNG)
-### HomePage googleVisionAPI typescript snippet
+
+# Cordova PlugIn
+I added Barcode Scanner plugIn which looks like below 
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Ionic_Barcode.PNG)
+## Barcode Scanner Html snippet
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Barcode_html.PNG)
+## Barcode Scanner typeScript snippet
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Barcode_ts.PNG)
+
+
 
 
 
