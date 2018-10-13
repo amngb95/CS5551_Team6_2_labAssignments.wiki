@@ -13,6 +13,33 @@ In this Lab we need to create two Applications One from Ionic and another from A
 # Code Explanation
 ## Ionic 
 First,we need to create Login and Register page looks like below
-
+## Login
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Ionic_Login.PNG) 
+### Login code Html snippet
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Login_Html.PNG)
+### Login code type script snippet
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Login_ts.PNG)
+
+## Register
+
+### Registration code Html snippet
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Register_html.PNG)
+
+## Home Page
+I create a home page with four square API and Google vision API which are shown below
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Ionic_Home.PNG)
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Ionic_Googlevision.PNG)
+
+### HomePage foursquareApi Html snippet
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Home_html.PNG)
+### HomePage foursquareApi typescript snippet
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/home_ts.PNG)
+### HomePage googleVisionAPI Html snippet
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Google_Vision_Html.PNG)
+### HomePage googleVisionAPI typescript snippet
+
+
+
+
+
 
