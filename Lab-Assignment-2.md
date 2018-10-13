@@ -21,7 +21,6 @@ First,we need to create Login and Register page looks like below
 
 ### Login code type script snippet
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Login_ts.PNG)
-
 ## Register
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Ionic_Registration.PNG)
 
