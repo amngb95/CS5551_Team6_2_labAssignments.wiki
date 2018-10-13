@@ -108,6 +108,10 @@ In zenhub I created 6 stories in two milestones which will be shown below
 
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Contribution_chart.PNG)
 
+# Youtube Link
+
+[https://www.youtube.com/watch?v=FDLkvKfhVvk&list=UUlO15qFB-kgDAx-oUxhVPDA&index=1](https://www.youtube.com/watch?v=FDLkvKfhVvk&list=UUlO15qFB-kgDAx-oUxhVPDA&index=1)
+
 
 
 
