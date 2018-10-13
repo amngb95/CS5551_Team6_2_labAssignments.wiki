@@ -64,8 +64,7 @@ In this we have the Signup Fuction where we have the Signup button activity
 ![Signup](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Sign%20Up%20Code.PNG)
 
 
-In this we have the Login Function of the where we have created login activity ![Login Event ]
-(https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Login%20Event.PNG)
+In this we have the Login Function of the where we have created login activity ![Login Activity](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Login%20Event.PNG)
 
 In this we have fire base Authentication and google services json  to the Application 
 The code snippet for the fire base authentication 
