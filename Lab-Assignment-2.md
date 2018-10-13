@@ -69,7 +69,7 @@ In this we have the Login Function of the where we have created login activity !
 
 In this we have fire base Authentication and google services json  to the Application 
 The code snippet for the fire base authentication 
-![Firebase ](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Firebase%20Authentication.PNG)
+![Firebase](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Firebase%20Authentication.PNG)
 
 In the Application we have the Api which is google vision api 
 the small code snippet for the api is 
