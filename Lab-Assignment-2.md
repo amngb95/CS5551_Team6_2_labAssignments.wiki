@@ -15,12 +15,15 @@ In this Lab we need to create two Applications One from Ionic and another from A
 First,we need to create Login and Register page looks like below
 ## Login
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Ionic_Login.PNG) 
+
 ### Login code Html snippet
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Login_Html.PNG)
+
 ### Login code type script snippet
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Login_ts.PNG)
 
 ## Register
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Ionic_Registration.PNG)
 
 ### Registration code Html snippet
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Register_html.PNG)
@@ -67,7 +70,9 @@ In zenhub I created 6 stories in two milestones which will be shown below
 ## BurnDownchart for Ionic Application
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Ionic_Burndownchart.PNG)
 
+# Contribution Chart
 
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Contribution_chart.PNG)
 
 
 
