@@ -11,7 +11,7 @@ class id : 42
 In this Lab we need to create two Applications One from Ionic and another from Android.In Ionic we need to create Login,Register and Home Pages In Home Page we need to create two MashUp Applications with one cordova Plugin also we need to write testcases for Ionic Application.In Android we need to create Login,Register pages In Home Page we need to create Machine Learning API and registered users needs to be stored in FireBase Database.
 
 # Code Explanation
-## Ionic 
+# Ionic 
 First,we need to create Login and Register page looks like below
 ## Login
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Ionic_Login.PNG) 
