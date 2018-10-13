@@ -54,6 +54,20 @@ Result of Testing is below
 
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Testcase_Result.PNG)
 
+# ZenHub
+In zenhub I created 6 stories in two milestones which will be shown below 
+
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/ZenHub_1.PNG)
+
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/ZenHub_2.PNG)
+
+## BurnDownchart for Android Application 
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Android_Burndownchart.PNG)
+
+## BurnDownchart for Ionic Application
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Ionic_Burndownchart.PNG)
+
+
 
 
 
