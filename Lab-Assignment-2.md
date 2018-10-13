@@ -45,6 +45,16 @@ I added Barcode Scanner plugIn which looks like below
 ## Barcode Scanner typeScript snippet
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Barcode_ts.PNG)
 
+# TestCase
+First we need to Install Karma and Jasmine for Testing in Terminal and create config.js
+Code for homeTest unit testing is below 
+
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Testcase_Home.PNG)
+Result of Testing is below 
+
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Testcase_Result.PNG)
+
+
 
 
 
