@@ -56,6 +56,42 @@ Result of Testing is below
 
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Ionic_Documents/Testcase_Result.PNG)
 
+# Android:
+
+Code Explanation : 
+
+In this we have the Signup Fuction where we have the Signup button activity 
+![Signup](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Sign%20Up%20Code.PNG)
+
+
+In this we have the Login Function of the where we have created login activity ![Login Event ]
+(https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Login%20Event.PNG)
+
+In this we have fire base Authentication and google services json  to the Application 
+The code snippet for the fire base authentication 
+![Firebase ](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Firebase%20Authentication.PNG)
+
+In the Application we have the Api which is google vision api 
+the small code snippet for the api is 
+![API ](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/API%20Usuage.PNG)
+
+
+## Outputs
+This is the Android Login:
+![Android Login](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Register%20Page.png)
+
+The Login Page 
+![Login ](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Login.png)
+
+The main activity output 
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Android%20home%20Page.png)
+
+The API output in the android 
+![API Output ](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab2/Android_Documents/Vision%20Api%20Output.png)
+
+
+
+
 # ZenHub
 In zenhub I created 6 stories in two milestones which will be shown below 
 
