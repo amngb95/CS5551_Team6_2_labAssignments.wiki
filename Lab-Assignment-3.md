@@ -63,3 +63,11 @@ If we click the delete button on HomePage then answer will be deleted for that p
 
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab3/Documents/DeleteServercode.PNG)
 
+# Contribution Chart
+
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab3/Documents/ContributionChart.PNG)
+
+# Conclusion:
+
+Finally,CRUD Operations are Implemented in HomePage Functionality.
+
