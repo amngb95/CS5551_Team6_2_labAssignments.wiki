@@ -12,7 +12,7 @@ In this Assignment we created Mean Stack Client-server Application related to my
 
 # Code Explanation:
 CRUD Operations are Implemented in Home Page Functionality of my Project.
-## Read:
+# Read:
 User Logged in with his credentials,then he will redirect to Homepage.Once the Homepage launches then some questions will be display on UI.The same questions I am fetching from Database and displaying in Home Page and it shown below
 
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab3/Documents/Home.PNG)
