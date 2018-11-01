@@ -63,6 +63,15 @@ If we click the delete button on HomePage then answer will be deleted for that p
 
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab3/Documents/DeleteServercode.PNG)
 
+# Node_Modules:
+In node_modules we use node mailer.So,The purpose of node mailer is mail that can be send from one gmail address to another.In our Project we use our email address to send the messages which it is shown below
+
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab3/Documents/Node%20Module.JPG)
+
+Email Confirmation Screenshot is Below
+
+![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab3/Documents/Email%20Received.JPG)
+
 # Contribution Chart
 
 ![](https://github.com/amngb95/CS5551_Team6_2_labAssignments/blob/master/Lab3/Documents/ContributionChart.PNG)
